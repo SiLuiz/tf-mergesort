@@ -12,7 +12,7 @@ Para execução:
 3. As saídas esperadas são as dos vetores citadas acima.
 
 Estrutura (comentários presentes no código)
-  main        -> inicializa $a0, $a1, $a2 e chama merge_sort
-  merge_sort  -> recursiva: divide o vetor ao meio e chama merge
-  merge       -> aninhada (folha): junta as duas metades ordenadas usando trocas simples (bubble) locais
+1. main        -> inicializa $a0, $a1, $a2 e chama merge_sort
+2. merge_sort  -> recursiva: divide o vetor ao meio e chama merge
+3. merge       -> aninhada (folha): junta as duas metades ordenadas usando trocas simples (bubble) locais
 
